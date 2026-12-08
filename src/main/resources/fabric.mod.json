@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "id": "smart-view-culling",
+  "version": "1.0.0",
+  "name": "Smart View Culling (Poco F6 Pro)",
+  "description": "Hides entities and particles behind the player to boost FPS.",
+  "authors": ["PocoGamer"],
+  "environment": "client",
+  "mixins": [
+    "smart-view-culling.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.3"
+  }
+}
